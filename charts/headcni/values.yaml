@@ -9,7 +9,7 @@
 image:
   # Image repository address
   # Type: string | Required: true | Example: "binrc/headcni:1.0.4"
-  repository: "registry.cn-hongkong.aliyuncs.com/binrc/headcni:1.0.13" # cni daemon image
+  repository: "registry.cn-hongkong.aliyuncs.com/binrc/headcni:1.0.14" # cni daemon image
   # Image pull policy: Always, IfNotPresent, Never
   # Type: string | Default: "IfNotPresent"
   pullPolicy: IfNotPresent
